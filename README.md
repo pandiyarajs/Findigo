@@ -8,31 +8,7 @@ Findigo helps travelers find and verify lost items in a web app using 5,000 simu
 
 **Custom use case · Track 2 · Python, LangChain Core and LangGraph**
 
-[Read the 4:43 walkthrough](demo/week2/Findigo-walkthrough.md) · [Chapter player](demo/week2/index.html) · [English captions](demo/week2/Findigo.srt)
-
 [Read the project and evaluation report](docs/Findigo-Week-2.pdf) · [Editable document for Google Docs](docs/Findigo-Week-2.docx) · [Full recorded measurements](data/benchmark.json)
-
-The repository includes the transcript and captions. To enable video playback, place the separately distributed `Findigo-Week2-Demo.mp4` in `demo/week2/` and open the player locally. The recording uses the seeded reports, with no local additions. It opens with the presenter’s recording and continues with locally generated narration based on the cleaned voice sample.
-
-| Time | What to watch |
-|---|---|
-| 00:06 | Introduce Findigo and how Codex helped build it |
-| 00:21 | Index one report in SQLite and ChromaDB |
-| 00:35 | Follow the parallel LangGraph branches and optional reranking |
-| 01:01 | Check how the app verifies a response against the source |
-| 01:15 | Compare the traveler’s description with the finder’s report |
-| 01:24 | Enter the search in Findigo |
-| 01:33 | Compare Keyword Search, Semantic Search, Hybrid Search and Hybrid Search + Reranking |
-| 01:49 | Score the top five across 100 generated queries |
-| 02:10 | Calculate reciprocal rank for the backpack |
-| 02:30 | Isolate the effect of reranking |
-| 02:46 | Inspect a missed wallet and retry with new clues |
-| 03:08 | Check a citation against the original report |
-| 03:22 | Test a question the report cannot answer |
-| 03:43 | Compare source support, answer success and correct refusals |
-| 04:05 | Check the warm p95 latency budget |
-| 04:20 | Identify limits of the generated data |
-| 04:29 | Closing thought |
 
 ## Run on the prepared Mac
 

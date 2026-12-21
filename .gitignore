@@ -4,10 +4,5 @@ data/chroma/
 *.log
 .DS_Store
 
-# Keep drafts, voice samples and duplicate exports local.
-/demo/*
-!/demo/index.html
-!/demo/week2/
-/demo/week2/*.mp3
-/demo/week2/*.mov
-/demo/week2/*.mp4
+# Keep demo files local.
+demo/
