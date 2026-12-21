@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Findigo · Lost somewhere. Found smarter.</title>
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar wrap">
+        <a class="wordmark" href="/" aria-label="Findigo home"
+          ><img src="logo.svg" alt="" /><b>Find<span>igo</span></b></a
+        >
+        <nav aria-label="Main">
+          <button data-page="find" class="active"><i data-icon="search"></i>Find items</button>
+          <button data-page="saved"><i data-icon="save"></i>Saved<span id="badge"></span></button>
+          <button data-page="lab"><i data-icon="flask"></i>Retrieval lab</button>
+        </nav>
+        <button class="primary" id="report"><i data-icon="plus"></i>Report a find</button>
+      </div>
+    </header>
+    <main>
+      <section id="find">
+        <div class="hero">
+          <svg
+            class="flight"
+            aria-hidden="true"
+            viewBox="0 0 1440 385"
+            preserveAspectRatio="xMidYMid slice"
+          >
+            <g
+              fill="none"
+              stroke="#93b4fc"
+              stroke-linecap="round"
+              stroke-width="2.2"
+              stroke-dasharray="6 10"
+            >
+              <path d="M-35 299C61 279 183 210 139 175S45 296 161 217Q204 188 234 122" />
+              <path d="M1156 226C1222 273 1332 223 1328 178S1244 179 1300 248Q1359 305 1490 254" />
+            </g>
+            <g
+              transform="translate(205 68) rotate(8 50 45)"
+              stroke="#4275f5"
+              stroke-width="3.3"
+              stroke-linejoin="round"
+              fill="#fff"
+            >
+              <path d="M3 38L98 0 69 84 45 57 28 70 27 48Z" fill="#dceaff" />
+              <path d="M3 38L98 0 27 48Z" />
+              <path d="M28 70L37 51 98 0 27 48Z" fill="#8eb8ff" />
+              <path d="M37 51L69 84 98 0Z" fill="#f7faff" />
+            </g>
+            <g transform="translate(1126 105) rotate(15 46 58)">
+              <ellipse cx="52" cy="115" rx="41" ry="10" fill="#d8e7ff" />
+              <path
+                d="M51 109C41 97 11 63 11 41a40 40 0 1 1 80 0Q91 68 51 109Z"
+                fill="#92baff"
+                stroke="#416fff"
+                stroke-width="3"
+              />
+              <path
+                d="M51 109C35 86 23 64 23 41A34 39 0 1 1 91 41Q91 68 51 109Z"
+                fill="#dceaff"
+                stroke="#416fff"
+                stroke-width="3"
+              />
+              <circle cx="56" cy="41" r="16" fill="white" stroke="#416fff" stroke-width="3" />
+            </g>
+            <g fill="#ffbe3e">
+              <path
+                id="star"
+                d="M172 72Q174 85 185 86Q174 87 172 100Q170 87 159 86Q170 85 172 72"
+              />
+              <use href="#star" x="1068" y="13" />
+            </g>
+            <g fill="#78a4ff">
+              <use href="#star" x="157" y="102" />
+              <use href="#star" x="926" y="-26" />
+            </g>
+          </svg>
+          <div class="heroContent">
+            <h1>
+              Lost somewhere.
+              <span
+                >Found smarter.<svg viewBox="0 0 190 16" aria-hidden="true">
+                  <path
+                    d="M4 12Q75 -2 185 8"
+                    stroke="#7fa6ff"
+                    stroke-width="6"
+                    fill="none"
+                    stroke-linecap="round"
+                  /></svg
+              ></span>
+            </h1>
+            <p>
+              Describe your item and let AI search <strong id="count">5,000</strong> found items for
+              a match.
+            </p>
+            <form id="searchForm">
+              <label class="query"
+                ><i data-icon="sparkle"></i
+                ><input
+                  name="query"
+                  aria-label="Describe your lost item"
+                  placeholder="I lost a blue backpack with a broken zipper near the airport…"
+                  maxlength="300"
+                  autocomplete="off" /><button
+                  type="button"
+                  id="clear"
+                  aria-label="Clear search"
+                  hidden
+                >
+                  <i data-icon="x"></i></button
+              ></label>
+              <div class="formBottom">
+                <div class="filters">
+                  <label
+                    ><i data-icon="pin"></i
+                    ><select name="location" aria-label="Location"></select
+                    ><i data-icon="down"></i
+                  ></label>
+                  <label
+                    ><i data-icon="calendar"></i
+                    ><select name="day" aria-label="Date found"></select
+                    ><i data-icon="down"></i
+                  ></label>
+                  <label
+                    ><i data-icon="grid"></i
+                    ><select name="kind" aria-label="Category"></select
+                    ><i data-icon="down"></i
+                  ></label>
+                </div>
+                <button class="primary searchBtn"><i data-icon="search"></i>Search</button>
+              </div>
+            </form>
+            <div class="examples">
+              <span>Try</span><button data-example="0">Blue backpack</button
+              ><button data-example="1">Black headphones</button
+              ><button data-example="2">Keys with a star</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="listing" class="wrap"></section>
+      <section id="lab" class="wrap" hidden></section>
+    </main>
+    <footer class="wrap"><span>Findigo · Local demo</span><span id="clock"></span></footer>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <script src="art.js"></script>
+    <script src="evaluation.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

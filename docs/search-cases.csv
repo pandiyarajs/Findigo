@@ -1,0 +1,116 @@
+﻿Set,Case,Query,Target,Keyword Search rank,Semantic Search rank,Hybrid Search rank,Hybrid Search + Reranking rank,Top ID after reranking,Top 5 hit,RR@10
+Generated,1,Left my jet black Jansport bag at airport. It has a star badge.,FND-0027,1,1,1,1,FND-0027,1,1.0
+Generated,2,Missing Grey Bottle near Airport Terminal 3 with floral stickers,FND-0077,1,2,2,2,FND-1911,1,0.5
+Generated,3,Has anyone seen a Polaroid shades around library? circular glasses,FND-0127,1,1,1,1,FND-0127,1,1.0
+Generated,4,"crimson notebook computer by HP, fabric case, last seen high street",FND-0177,3,1,1,1,FND-0177,1,1.0
+Generated,5,I lost a Grey Apple Watch on 2026-11-02 at riverside,FND-0227,1,1,1,1,FND-0227,1,1.0
+Generated,6,Left my lavender Apple notebook computer at airport. It has a faded keys.,FND-0277,Outside top 10,1,1,1,FND-0277,1,1.0
+Generated,7,Missing Purple Bottle near North Station with ding on bottom,FND-0327,1,1,1,1,FND-0327,1,1.0
+Generated,8,Has anyone seen a Lenovo notebook computer around waterfront? fabric case,FND-0377,9,1,1,1,FND-0377,1,1.0
+Generated,9,"lavender headset by Marshall, left ear pad ripped, last seen high street",FND-0427,6,1,1,1,FND-0427,1,1.0
+Generated,10,I lost a White Fossil Wallet on 2026-10-23 at beach,FND-0477,1,1,1,1,FND-0477,1,1.0
+Generated,11,Left my lavender Timex wristwatch at airport mall. It has a marked dial.,FND-0527,1,1,1,1,FND-0527,1,1.0
+Generated,12,Missing Blue Sunglasses near Riverside Park with mottled rims,FND-0577,2,Outside top 10,1,1,FND-0577,1,1.0
+Generated,13,Has anyone seen a Yeti flask around high street? ding on bottom,FND-0627,1,1,1,1,FND-0627,1,1.0
+Generated,14,"olive flask by Camelbak, floral stickers, last seen city hall",FND-0677,8,3,1,1,FND-0677,1,1.0
+Generated,15,I lost a Yellow Lenovo Laptop on 2026-12-16 at high street,FND-0727,1,1,1,1,FND-0727,1,1.0
+Generated,16,Left my jet black Fulton brolly at convention center. It has a damaged spoke.,FND-0777,1,1,1,1,FND-0777,1,1.0
+Generated,17,Missing Black Bottle near Waterfront Mall with pop up cap,FND-0827,1,2,1,1,FND-0827,1,1.0
+Generated,18,Has anyone seen a Herschel bag around university? worn shoulder strap,FND-0877,1,1,1,1,FND-0877,1,1.0
+Generated,19,"olive bag by Herschel, stripes on the pouch, last seen city hall",FND-0927,4,2,2,1,FND-0927,1,1.0
+Generated,20,I lost a Black Polaroid Sunglasses on 2026-09-26 at waterfront,FND-0977,1,1,1,1,FND-0977,1,1.0
+Generated,21,Left my crimson Xiaomi smartphone at beach. It has a round holder.,FND-1027,3,1,1,1,FND-1027,1,1.0
+Generated,22,Missing Brown Umbrella near Downtown Plaza with stripy top,FND-1077,1,1,1,1,FND-1077,1,1.0
+Generated,23,Has anyone seen a Apple wristwatch around beach? woven strap,FND-1127,Outside top 10,5,1,1,FND-1127,1,1.0
+Generated,24,"tangerine bag by Adidas, star badge, last seen airport mall",FND-1177,3,1,1,1,FND-1177,1,1.0
+Generated,25,I lost a Green Honda Keys on 2026-11-13 at airport mall,FND-1227,1,2,2,1,FND-1227,1,1.0
+Generated,26,Left my olive Ray-Ban shades at airport mall. It has a mottled rims.,FND-1277,3,3,1,1,FND-1277,1,1.0
+Generated,27,Missing Yellow Umbrella near Public Beach with shiny border,FND-1327,3,3,3,3,FND-2925,1,0.3333333333333333
+Generated,28,Has anyone seen a Owala flask around high street? rubber cover,FND-1377,3,1,1,1,FND-1377,1,1.0
+Generated,29,"ivory smartphone by Google, shattered glass, last seen waterfront",FND-1427,1,5,2,1,FND-1427,1,1.0
+Generated,30,I lost a Purple Fulton Umbrella on 2026-09-23 at riverside,FND-1477,1,1,1,1,FND-1477,1,1.0
+Generated,31,Left my gray Totes brolly at riverside. It has a shiny border.,FND-1527,4,2,1,1,FND-1527,1,1.0
+Generated,32,Missing Orange Keys near Convention Center with heart keychain,FND-1577,1,1,1,1,FND-1577,1,1.0
+Generated,33,Has anyone seen a Jansport bag around north station? stripes on the pouch,FND-1627,7,1,1,1,FND-1627,1,1.0
+Generated,34,"crimson headset by JBL, folds up, last seen beach",FND-1677,3,1,1,1,FND-1677,1,1.0
+Generated,35,I lost a White Uniqlo Umbrella on 2026-10-18 at airport mall,FND-1727,1,1,1,1,FND-1727,1,1.0
+Generated,36,Left my tan Stanley flask at high street. It has a rubber cover.,FND-1777,2,2,1,1,FND-1777,1,1.0
+Generated,37,Missing Orange Umbrella near Central Library with shiny border,FND-1827,5,2,1,1,FND-1827,1,1.0
+Generated,38,Has anyone seen a Apple notebook computer around university? spaceship decal,FND-1877,Outside top 10,3,2,1,FND-1877,1,1.0
+Generated,39,"crimson notebook computer by HP, dent on edge, last seen beach",FND-1927,9,1,1,1,FND-1927,1,1.0
+Generated,40,I lost a Grey Owala Bottle on 2026-10-19 at waterfront,FND-1977,1,1,1,1,FND-1977,1,1.0
+Generated,41,Left my tan Acer notebook computer at high street. It has a fabric case.,FND-2027,5,1,1,1,FND-2027,1,1.0
+Generated,42,Missing Purple Headphones near Airport Terminal 3 with crescent decal,FND-2077,2,3,1,1,FND-2077,1,1.0
+Generated,43,Has anyone seen a Google smartphone around waterfront? loose screen film,FND-2127,Outside top 10,Outside top 10,1,1,FND-2127,1,1.0
+Generated,44,"navy key by Masterlock, circular fob, last seen airport mall",FND-2177,1,1,1,1,FND-2177,1,1.0
+Generated,45,I lost a Black Sony Headphones on 2026-12-04 at high street,FND-2227,1,2,2,1,FND-2227,1,1.0
+Generated,46,Left my rose Coach purse at north station. It has a change pouch.,FND-2277,8,2,1,1,FND-2277,1,1.0
+Generated,47,Missing Blue Watch near Airport Terminal 3 with etching underneath,FND-2327,3,5,1,1,FND-2327,1,1.0
+Generated,48,Has anyone seen a Gucci shades around north station? mottled rims,FND-2377,4,6,1,1,FND-2377,1,1.0
+Generated,49,"gray purse by Bellroy, white thread, last seen north station",FND-2427,8,1,1,1,FND-2427,1,1.0
+Generated,50,I lost a Grey Nike Backpack on 2026-10-04 at airport mall,FND-2477,1,2,2,1,FND-2477,1,1.0
+Generated,51,Left my rose Guess purse at city hall. It has a rubbed edge.,FND-2527,5,2,1,1,FND-2527,1,1.0
+Generated,52,Missing Green Wallet near High Street with gold button,FND-2577,4,Outside top 10,1,1,FND-2577,1,1.0
+Generated,53,Has anyone seen a Marshall headset around library? folds up,FND-2627,5,1,1,1,FND-2627,1,1.0
+Generated,54,"olive headset by Marshall, crescent decal, last seen beach",FND-2677,4,1,1,1,FND-2677,1,1.0
+Generated,55,I lost a White Toyota Keys on 2026-11-21 at airport,FND-2727,1,1,1,1,FND-2727,1,1.0
+Generated,56,Left my olive Knirps brolly at convention center. It has a timber grip.,FND-2777,10,1,1,1,FND-2777,1,1.0
+Generated,57,Missing White Bottle near Airport Mall with sipping tube,FND-2827,1,4,1,1,FND-2827,1,1.0
+Generated,58,Has anyone seen a Guess purse around downtown? change pouch,FND-2877,5,3,1,1,FND-2877,1,1.0
+Generated,59,"lavender brolly by Knirps, timber grip, last seen north station",FND-2927,Outside top 10,1,1,1,FND-2927,1,1.0
+Generated,60,I lost a Black Garmin Watch on 2026-11-02 at downtown,FND-2977,1,1,1,1,FND-2977,1,1.0
+Generated,61,Left my crimson Bose headset at library. It has a soft carrying pouch.,FND-3027,Outside top 10,1,1,1,FND-3027,1,1.0
+Generated,62,Missing Brown Umbrella near Convention Center with flower pattern,FND-3077,3,1,1,1,FND-3077,1,1.0
+Generated,63,Has anyone seen a Knirps brolly around waterfront? damaged spoke,FND-3127,3,3,1,1,FND-3127,1,1.0
+Generated,64,"mustard notebook computer by Asus, fabric case, last seen beach",FND-3177,10,8,3,1,FND-3177,1,1.0
+Generated,65,I lost a Blue HydroFlask Bottle on 2026-10-24 at library,FND-3227,1,1,1,1,FND-3227,1,1.0
+Generated,66,Left my lavender JBL headset at university. It has a folds up.,FND-3277,3,1,1,1,FND-3277,1,1.0
+Generated,67,Missing Orange Bottle near Convention Center with ding on bottom,FND-3327,2,1,1,1,FND-3327,1,1.0
+Generated,68,Has anyone seen a Dell notebook computer around waterfront? dent on edge,FND-3377,Outside top 10,6,4,4,FND-2588,1,0.25
+Generated,69,"olive flask by HydroFlask, ding on bottom, last seen downtown",FND-3427,5,4,1,1,FND-3427,1,1.0
+Generated,70,I lost a Green HydroFlask Bottle on 2026-11-16 at airport mall,FND-3477,1,2,1,1,FND-3477,1,1.0
+Generated,71,Left my tangerine Asus notebook computer at riverside. It has a hill sticker.,FND-3527,Outside top 10,3,1,1,FND-3527,1,1.0
+Generated,72,Missing White Wallet near Central Library with monogram,FND-3577,5,5,2,2,FND-1492,1,0.5
+Generated,73,Has anyone seen a Blunt brolly around north station? stripy top,FND-3627,7,6,1,1,FND-3627,1,1.0
+Generated,74,"navy headset by Beats, folds up, last seen riverside",FND-3677,4,1,1,1,FND-3677,1,1.0
+Generated,75,I lost a Purple Samsung Phone on 2026-12-09 at convention center,FND-3727,1,2,1,1,FND-3727,1,1.0
+Generated,76,Left my ivory Bellroy purse at high street. It has a folding leather.,FND-3777,2,2,2,1,FND-3777,1,1.0
+Generated,77,Missing Red Headphones near North Station with woven cord,FND-3827,5,2,2,2,FND-1366,1,0.5
+Generated,78,Has anyone seen a Timex wristwatch around downtown? woven strap,FND-3877,Outside top 10,7,3,3,FND-2107,1,0.3333333333333333
+Generated,79,"gray brolly by Blunt, flower pattern, last seen city hall",FND-3927,5,1,1,1,FND-3927,1,1.0
+Generated,80,I lost a Pink Persol Sunglasses on 2026-09-26 at downtown,FND-3977,1,1,1,1,FND-3977,1,1.0
+Generated,81,Left my rose Garmin wristwatch at beach. It has a silicone band.,FND-4027,Outside top 10,1,1,1,FND-4027,1,1.0
+Generated,82,Missing Pink Headphones near High Street with scratches on top,FND-4077,2,1,1,1,FND-4077,1,1.0
+Generated,83,Has anyone seen a Stanley flask around downtown? sipping tube,FND-4127,6,2,1,1,FND-4127,1,1.0
+Generated,84,"ivory flask by Yeti, rubber cover, last seen north station",FND-4177,Outside top 10,8,1,1,FND-4177,1,1.0
+Generated,85,I lost a Purple Fitbit Watch on 2026-09-24 at city hall,FND-4227,1,1,1,1,FND-4227,1,1.0
+Generated,86,Left my mustard Beats headset at beach. It has a folds up.,FND-4277,4,1,1,1,FND-4277,1,1.0
+Generated,87,Missing Orange Backpack near Public Beach with star badge,FND-4327,1,1,1,1,FND-4327,1,1.0
+Generated,88,Has anyone seen a HydroFlask flask around waterfront? handle,FND-4377,4,8,3,3,FND-2518,1,0.3333333333333333
+Generated,89,"lavender brolly by Knirps, spotty pattern, last seen north station",FND-4427,5,1,1,1,FND-4427,1,1.0
+Generated,90,I lost a White Timberland Wallet on 2026-11-16 at north station,FND-4477,1,1,1,1,FND-4477,1,1.0
+Generated,91,Left my ivory Repel brolly at high street. It has a flower pattern.,FND-4527,Outside top 10,3,1,1,FND-4527,1,1.0
+Generated,92,Missing Brown Headphones near Waterfront Mall with crescent decal,FND-4577,1,2,1,1,FND-4577,1,1.0
+Generated,93,Has anyone seen a Oppo smartphone around beach? kitten decal,FND-4627,Outside top 10,2,2,2,FND-2820,1,0.5
+Generated,94,"crimson headset by Beats, left ear pad ripped, last seen downtown",FND-4677,10,1,1,1,FND-4677,1,1.0
+Generated,95,I lost a Red Yale Keys on 2026-11-28 at waterfront,FND-4727,1,1,1,1,FND-4727,1,1.0
+Generated,96,Left my jet black Persol shades at university. It has a golden nose piece.,FND-4777,1,3,1,1,FND-4777,1,1.0
+Generated,97,Missing Red Sunglasses near Central Library with crooked temple,FND-4827,6,2,2,2,FND-1593,1,0.5
+Generated,98,Has anyone seen a JBL headset around beach? woven cord,FND-4877,9,2,2,2,FND-2948,1,0.5
+Generated,99,"tangerine shades by Oakley, reflective shades, last seen beach",FND-4927,Outside top 10,1,1,1,FND-4927,1,1.0
+Generated,100,I lost a Green Totes Umbrella on 2026-10-21 at downtown,FND-4977,1,1,1,1,FND-4977,1,1.0
+Challenge,1,My navy school bag with a damaged zip at Terminal 3,FND-0001,1,2,2,1,FND-0001,1,1.0
+Challenge,2,My Nike carryall will not zip shut. I was catching a flight from the third terminal.,FND-0001,1,2,1,1,FND-0001,1,1.0
+Challenge,3,Left a pair of Sony cans at the North Station. The padding is coming off on one side.,FND-0002,8,3,5,5,FND-1278,1,0.2
+Challenge,4,My dark listening gear went missing on the train. One of the earcups has a split.,FND-0002,Outside top 10,9,9,9,FND-4723,0,0.1111111111111111
+Challenge,5,"Tan Fossil billfold at the library, made of folding leather",FND-0003,1,1,1,1,FND-0003,1,1.0
+Challenge,6,I may have dropped the thing I put my cards in while borrowing books.,FND-0003,Outside top 10,Outside top 10,Outside top 10,Outside top 10,,0,0
+Challenge,7,Gold coloured Yale keyring with a little star near Downtown Plaza,FND-0004,1,1,1,1,FND-0004,1,1.0
+Challenge,8,Olive Owala flask covered in flowers along High Street,FND-0005,1,2,1,1,FND-0005,1,1.0
+Challenge,9,Left my drink container outside the shops. Little blossoms all over it.,FND-0005,Outside top 10,Outside top 10,Outside top 10,Outside top 10,,0,0
+Challenge,10,Red parasol with a timber grip at the university,FND-0006,Outside top 10,3,1,1,FND-0006,1,1.0
+Challenge,11,Lost an orange Garmin with a flexible band near Waterfront Mall,FND-0007,3,1,2,1,FND-0007,1,1.0
+Challenge,12,"Purple Prada shades, reflective lenses, by Riverside Park",FND-0008,1,1,1,1,FND-0008,1,1.0
+Challenge,13,Eyewear with shiny lenses on a cycle ride near the sea,FND-0008,Outside top 10,Outside top 10,Outside top 10,Outside top 10,FND-1216,0,0
+Challenge,14,Grey MacBook with a spaceship decal at Airport Mall,FND-0009,Outside top 10,1,1,1,FND-0009,1,1.0
+Challenge,15,"Kitten on the back of my rose mobile, lost at City Hall",FND-0010,Outside top 10,1,1,1,FND-0010,1,1.0

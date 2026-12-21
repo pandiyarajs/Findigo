@@ -1,0 +1,402 @@
+[
+  {
+    "query": "Left my jet black Jansport bag at airport. It has a star badge.",
+    "expected": "FND-0027"
+  },
+  {
+    "query": "Missing Grey Bottle near Airport Terminal 3 with floral stickers",
+    "expected": "FND-0077"
+  },
+  {
+    "query": "Has anyone seen a Polaroid shades around library? circular glasses",
+    "expected": "FND-0127"
+  },
+  {
+    "query": "crimson notebook computer by HP, fabric case, last seen high street",
+    "expected": "FND-0177"
+  },
+  {
+    "query": "I lost a Grey Apple Watch on 2026-11-02 at riverside",
+    "expected": "FND-0227"
+  },
+  {
+    "query": "Left my lavender Apple notebook computer at airport. It has a faded keys.",
+    "expected": "FND-0277"
+  },
+  {
+    "query": "Missing Purple Bottle near North Station with ding on bottom",
+    "expected": "FND-0327"
+  },
+  {
+    "query": "Has anyone seen a Lenovo notebook computer around waterfront? fabric case",
+    "expected": "FND-0377"
+  },
+  {
+    "query": "lavender headset by Marshall, left ear pad ripped, last seen high street",
+    "expected": "FND-0427"
+  },
+  {
+    "query": "I lost a White Fossil Wallet on 2026-10-23 at beach",
+    "expected": "FND-0477"
+  },
+  {
+    "query": "Left my lavender Timex wristwatch at airport mall. It has a marked dial.",
+    "expected": "FND-0527"
+  },
+  {
+    "query": "Missing Blue Sunglasses near Riverside Park with mottled rims",
+    "expected": "FND-0577"
+  },
+  {
+    "query": "Has anyone seen a Yeti flask around high street? ding on bottom",
+    "expected": "FND-0627"
+  },
+  {
+    "query": "olive flask by Camelbak, floral stickers, last seen city hall",
+    "expected": "FND-0677"
+  },
+  {
+    "query": "I lost a Yellow Lenovo Laptop on 2026-12-16 at high street",
+    "expected": "FND-0727"
+  },
+  {
+    "query": "Left my jet black Fulton brolly at convention center. It has a damaged spoke.",
+    "expected": "FND-0777"
+  },
+  {
+    "query": "Missing Black Bottle near Waterfront Mall with pop up cap",
+    "expected": "FND-0827"
+  },
+  {
+    "query": "Has anyone seen a Herschel bag around university? worn shoulder strap",
+    "expected": "FND-0877"
+  },
+  {
+    "query": "olive bag by Herschel, stripes on the pouch, last seen city hall",
+    "expected": "FND-0927"
+  },
+  {
+    "query": "I lost a Black Polaroid Sunglasses on 2026-09-26 at waterfront",
+    "expected": "FND-0977"
+  },
+  {
+    "query": "Left my crimson Xiaomi smartphone at beach. It has a round holder.",
+    "expected": "FND-1027"
+  },
+  {
+    "query": "Missing Brown Umbrella near Downtown Plaza with stripy top",
+    "expected": "FND-1077"
+  },
+  {
+    "query": "Has anyone seen a Apple wristwatch around beach? woven strap",
+    "expected": "FND-1127"
+  },
+  {
+    "query": "tangerine bag by Adidas, star badge, last seen airport mall",
+    "expected": "FND-1177"
+  },
+  {
+    "query": "I lost a Green Honda Keys on 2026-11-13 at airport mall",
+    "expected": "FND-1227"
+  },
+  {
+    "query": "Left my olive Ray-Ban shades at airport mall. It has a mottled rims.",
+    "expected": "FND-1277"
+  },
+  {
+    "query": "Missing Yellow Umbrella near Public Beach with shiny border",
+    "expected": "FND-1327"
+  },
+  {
+    "query": "Has anyone seen a Owala flask around high street? rubber cover",
+    "expected": "FND-1377"
+  },
+  {
+    "query": "ivory smartphone by Google, shattered glass, last seen waterfront",
+    "expected": "FND-1427"
+  },
+  {
+    "query": "I lost a Purple Fulton Umbrella on 2026-09-23 at riverside",
+    "expected": "FND-1477"
+  },
+  {
+    "query": "Left my gray Totes brolly at riverside. It has a shiny border.",
+    "expected": "FND-1527"
+  },
+  {
+    "query": "Missing Orange Keys near Convention Center with heart keychain",
+    "expected": "FND-1577"
+  },
+  {
+    "query": "Has anyone seen a Jansport bag around north station? stripes on the pouch",
+    "expected": "FND-1627"
+  },
+  {
+    "query": "crimson headset by JBL, folds up, last seen beach",
+    "expected": "FND-1677"
+  },
+  {
+    "query": "I lost a White Uniqlo Umbrella on 2026-10-18 at airport mall",
+    "expected": "FND-1727"
+  },
+  {
+    "query": "Left my tan Stanley flask at high street. It has a rubber cover.",
+    "expected": "FND-1777"
+  },
+  {
+    "query": "Missing Orange Umbrella near Central Library with shiny border",
+    "expected": "FND-1827"
+  },
+  {
+    "query": "Has anyone seen a Apple notebook computer around university? spaceship decal",
+    "expected": "FND-1877"
+  },
+  {
+    "query": "crimson notebook computer by HP, dent on edge, last seen beach",
+    "expected": "FND-1927"
+  },
+  {
+    "query": "I lost a Grey Owala Bottle on 2026-10-19 at waterfront",
+    "expected": "FND-1977"
+  },
+  {
+    "query": "Left my tan Acer notebook computer at high street. It has a fabric case.",
+    "expected": "FND-2027"
+  },
+  {
+    "query": "Missing Purple Headphones near Airport Terminal 3 with crescent decal",
+    "expected": "FND-2077"
+  },
+  {
+    "query": "Has anyone seen a Google smartphone around waterfront? loose screen film",
+    "expected": "FND-2127"
+  },
+  {
+    "query": "navy key by Masterlock, circular fob, last seen airport mall",
+    "expected": "FND-2177"
+  },
+  {
+    "query": "I lost a Black Sony Headphones on 2026-12-04 at high street",
+    "expected": "FND-2227"
+  },
+  {
+    "query": "Left my rose Coach purse at north station. It has a change pouch.",
+    "expected": "FND-2277"
+  },
+  {
+    "query": "Missing Blue Watch near Airport Terminal 3 with etching underneath",
+    "expected": "FND-2327"
+  },
+  {
+    "query": "Has anyone seen a Gucci shades around north station? mottled rims",
+    "expected": "FND-2377"
+  },
+  {
+    "query": "gray purse by Bellroy, white thread, last seen north station",
+    "expected": "FND-2427"
+  },
+  {
+    "query": "I lost a Grey Nike Backpack on 2026-10-04 at airport mall",
+    "expected": "FND-2477"
+  },
+  {
+    "query": "Left my rose Guess purse at city hall. It has a rubbed edge.",
+    "expected": "FND-2527"
+  },
+  {
+    "query": "Missing Green Wallet near High Street with gold button",
+    "expected": "FND-2577"
+  },
+  {
+    "query": "Has anyone seen a Marshall headset around library? folds up",
+    "expected": "FND-2627"
+  },
+  {
+    "query": "olive headset by Marshall, crescent decal, last seen beach",
+    "expected": "FND-2677"
+  },
+  {
+    "query": "I lost a White Toyota Keys on 2026-11-21 at airport",
+    "expected": "FND-2727"
+  },
+  {
+    "query": "Left my olive Knirps brolly at convention center. It has a timber grip.",
+    "expected": "FND-2777"
+  },
+  {
+    "query": "Missing White Bottle near Airport Mall with sipping tube",
+    "expected": "FND-2827"
+  },
+  {
+    "query": "Has anyone seen a Guess purse around downtown? change pouch",
+    "expected": "FND-2877"
+  },
+  {
+    "query": "lavender brolly by Knirps, timber grip, last seen north station",
+    "expected": "FND-2927"
+  },
+  {
+    "query": "I lost a Black Garmin Watch on 2026-11-02 at downtown",
+    "expected": "FND-2977"
+  },
+  {
+    "query": "Left my crimson Bose headset at library. It has a soft carrying pouch.",
+    "expected": "FND-3027"
+  },
+  {
+    "query": "Missing Brown Umbrella near Convention Center with flower pattern",
+    "expected": "FND-3077"
+  },
+  {
+    "query": "Has anyone seen a Knirps brolly around waterfront? damaged spoke",
+    "expected": "FND-3127"
+  },
+  {
+    "query": "mustard notebook computer by Asus, fabric case, last seen beach",
+    "expected": "FND-3177"
+  },
+  {
+    "query": "I lost a Blue HydroFlask Bottle on 2026-10-24 at library",
+    "expected": "FND-3227"
+  },
+  {
+    "query": "Left my lavender JBL headset at university. It has a folds up.",
+    "expected": "FND-3277"
+  },
+  {
+    "query": "Missing Orange Bottle near Convention Center with ding on bottom",
+    "expected": "FND-3327"
+  },
+  {
+    "query": "Has anyone seen a Dell notebook computer around waterfront? dent on edge",
+    "expected": "FND-3377"
+  },
+  {
+    "query": "olive flask by HydroFlask, ding on bottom, last seen downtown",
+    "expected": "FND-3427"
+  },
+  {
+    "query": "I lost a Green HydroFlask Bottle on 2026-11-16 at airport mall",
+    "expected": "FND-3477"
+  },
+  {
+    "query": "Left my tangerine Asus notebook computer at riverside. It has a hill sticker.",
+    "expected": "FND-3527"
+  },
+  {
+    "query": "Missing White Wallet near Central Library with monogram",
+    "expected": "FND-3577"
+  },
+  {
+    "query": "Has anyone seen a Blunt brolly around north station? stripy top",
+    "expected": "FND-3627"
+  },
+  {
+    "query": "navy headset by Beats, folds up, last seen riverside",
+    "expected": "FND-3677"
+  },
+  {
+    "query": "I lost a Purple Samsung Phone on 2026-12-09 at convention center",
+    "expected": "FND-3727"
+  },
+  {
+    "query": "Left my ivory Bellroy purse at high street. It has a folding leather.",
+    "expected": "FND-3777"
+  },
+  {
+    "query": "Missing Red Headphones near North Station with woven cord",
+    "expected": "FND-3827"
+  },
+  {
+    "query": "Has anyone seen a Timex wristwatch around downtown? woven strap",
+    "expected": "FND-3877"
+  },
+  {
+    "query": "gray brolly by Blunt, flower pattern, last seen city hall",
+    "expected": "FND-3927"
+  },
+  {
+    "query": "I lost a Pink Persol Sunglasses on 2026-09-26 at downtown",
+    "expected": "FND-3977"
+  },
+  {
+    "query": "Left my rose Garmin wristwatch at beach. It has a silicone band.",
+    "expected": "FND-4027"
+  },
+  {
+    "query": "Missing Pink Headphones near High Street with scratches on top",
+    "expected": "FND-4077"
+  },
+  {
+    "query": "Has anyone seen a Stanley flask around downtown? sipping tube",
+    "expected": "FND-4127"
+  },
+  {
+    "query": "ivory flask by Yeti, rubber cover, last seen north station",
+    "expected": "FND-4177"
+  },
+  {
+    "query": "I lost a Purple Fitbit Watch on 2026-09-24 at city hall",
+    "expected": "FND-4227"
+  },
+  {
+    "query": "Left my mustard Beats headset at beach. It has a folds up.",
+    "expected": "FND-4277"
+  },
+  {
+    "query": "Missing Orange Backpack near Public Beach with star badge",
+    "expected": "FND-4327"
+  },
+  {
+    "query": "Has anyone seen a HydroFlask flask around waterfront? handle",
+    "expected": "FND-4377"
+  },
+  {
+    "query": "lavender brolly by Knirps, spotty pattern, last seen north station",
+    "expected": "FND-4427"
+  },
+  {
+    "query": "I lost a White Timberland Wallet on 2026-11-16 at north station",
+    "expected": "FND-4477"
+  },
+  {
+    "query": "Left my ivory Repel brolly at high street. It has a flower pattern.",
+    "expected": "FND-4527"
+  },
+  {
+    "query": "Missing Brown Headphones near Waterfront Mall with crescent decal",
+    "expected": "FND-4577"
+  },
+  {
+    "query": "Has anyone seen a Oppo smartphone around beach? kitten decal",
+    "expected": "FND-4627"
+  },
+  {
+    "query": "crimson headset by Beats, left ear pad ripped, last seen downtown",
+    "expected": "FND-4677"
+  },
+  {
+    "query": "I lost a Red Yale Keys on 2026-11-28 at waterfront",
+    "expected": "FND-4727"
+  },
+  {
+    "query": "Left my jet black Persol shades at university. It has a golden nose piece.",
+    "expected": "FND-4777"
+  },
+  {
+    "query": "Missing Red Sunglasses near Central Library with crooked temple",
+    "expected": "FND-4827"
+  },
+  {
+    "query": "Has anyone seen a JBL headset around beach? woven cord",
+    "expected": "FND-4877"
+  },
+  {
+    "query": "tangerine shades by Oakley, reflective shades, last seen beach",
+    "expected": "FND-4927"
+  },
+  {
+    "query": "I lost a Green Totes Umbrella on 2026-10-21 at downtown",
+    "expected": "FND-4977"
+  }
+]
